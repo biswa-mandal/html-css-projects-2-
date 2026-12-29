@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us | DreamSpace Interiors</title>
+    <meta name="description" content="Get in touch with our New Town design studio and request a free consultation for your property.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato&amp;family=Playfair+Display:ital,wght@0,400..700;1,400..600&amp;family=Poppins:wght@500&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href="index.html" aria-label="DreamSpace home">
+          <svg viewBox="0 0 54 54" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="miter">
+            <path d="M3 47h48M6 47V21L27 4l21 17v26M12 47V24l15-12 15 12v23M18 47V27l9-7 9 7v20M24 47V30l3-2.5 3 2.5V47"/>
+          </svg>
+          DreamSpace
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="team.html">Our Team</a>
+          <a href="contact.html" aria-current="page">Contact Us</a>
+        </nav>
+        <a class="btn header-btn" href="contact.html#consultation">Book Consultation</a>
+        <details class="mobile-menu">
+          <summary aria-label="Navigation menu"><span></span></summary>
+          <nav aria-label="Mobile navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html">Projects</a>
+            <a href="team.html">Our Team</a>
+            <a href="contact.html" aria-current="page">Contact Us</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main">
+      <section class="section wrap booking" id="consultation">
+        <div class="booking-info">
+          <img src="images/consultation.jpg" alt="A sunlit corner of a living room with wood furniture">
+          <div>
+            <p class="eyebrow">Contact Us</p>
+            <h1>Book a Free <em>Consultation</em></h1>
+            <address>
+            <a href="#location" class="map-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Action Area I, New Town, Kolkata 700156</a>
+            <a href="tel:+913300000000"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2A20 20 0 0 1 2 5c0-1 1-2 2-2Z"/></svg>+91 33 0000 0000</a>
+            <a href="mailto:hello@dreamspace.example"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>hello@dreamspace.example</a>
+            <p><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>Mon – Sat, 10 am – 6 pm</p>
+          </address>
+          </div>
+        </div>
+        <form action="mailto:hello@dreamspace.example?subject=DreamSpace%20consultation" method="post" enctype="text/plain">
+          <label>Full Name
+            <input type="text" name="Full Name" autocomplete="name" placeholder="Your name" required maxlength="100">
+          </label>
+          <label>Email Address
+            <input type="email" name="Email Address" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <label>Phone Number
+            <input type="tel" name="Phone Number" autocomplete="tel" placeholder="+91 00000 00000" pattern="[+]?[0-9](?:[ ]?[0-9]){7,14}" title="Enter 8 to 15 digits, with optional spaces and a leading plus if needed." required>
+          </label>
+          <label>Property Location
+            <input type="text" name="Property Location" placeholder="Area and city" maxlength="150" required>
+          </label>
+          <label>Property Type
+            <select name="Property Type" required>
+              <option value="">Select a property</option>
+              <option>Apartment</option>
+              <option>House or villa</option>
+              <option>Office</option>
+              <option>Restaurant or café</option>
+              <option>Shop or showroom</option>
+              <option>Hotel</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Required Service
+            <select name="Required Service" required>
+              <option value="">Select a service</option>
+              <option>Residential Interior</option>
+              <option>Commercial Interior</option>
+              <option>Modular Kitchen</option>
+              <option>Bedroom Design</option>
+              <option>Living Room Design</option>
+              <option>Office Interior</option>
+              <option>Furniture Design</option>
+              <option>Renovation</option>
+            </select>
+          </label>
+          <label>Estimated Budget
+            <select name="Estimated Budget" required>
+              <option value="">Select a budget</option>
+              <option>Below ₹5 lakh</option>
+              <option>₹5 – 10 lakh</option>
+              <option>₹10 – 20 lakh</option>
+              <option>₹20 – 50 lakh</option>
+              <option>Above ₹50 lakh</option>
+              <option>To be discussed</option>
+            </select>
+          </label>
+          <label>Preferred Consultation Date
+            <input type="date" name="Preferred Consultation Date" required>
+          </label>
+          <label class="wide">Additional Message (optional)
+            <textarea rows="3" name="Additional Message" placeholder="What would you like to change about your space?" maxlength="500"></textarea>
+          </label>
+          <div class="wide submit">
+            <button class="btn dark" type="submit">Submit Enquiry</button>
+            <p>Demo form. This opens a draft in your email app. The sample address cannot receive enquiries.</p>
+          </div>
+        </form>
+      </section>
+
+      <section class="section shade" id="location" aria-labelledby="area-title">
+        <div class="wrap area-map">
+          <div>
+            <p class="eyebrow">Studio location</p>
+            <h2 id="area-title">Find us in <em>New Town</em></h2>
+            <address>Action Area I, New Town, Kolkata 700156<br>West Bengal, India</address>
+            <p>The map shows the neighbourhood. Please confirm your appointment and the building address before travelling.</p>
+            <p>Monday to Saturday, 10 am to 6 pm</p>
+            <a class="btn dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Action+Area+I%2C+New+Town%2C+Kolkata+700156%2C+West+Bengal%2C+India" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+          <iframe
+            title="Google map of Action Area I, New Town, Kolkata 700156"
+            src="https://www.google.com/maps?q=Action+Area+I%2C+New+Town%2C+Kolkata+700156%2C+West+Bengal%2C+India&amp;z=14&amp;output=embed"
+            width="720" height="420" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+          </iframe>
+        </div>
+      </section>
+
+      <section class="section wrap visit-guide" aria-labelledby="visit-title">
+        <div>
+          <p class="eyebrow">Before we meet</p>
+          <h2 id="visit-title">Your first <em>consultation</em></h2>
+        </div>
+        <div class="questions">
+          <details open>
+            <summary>What should I bring?</summary>
+            <p>A few photos of the room and a floor plan are helpful. If you have neither, tell us what feels awkward in the space and which pieces you want to keep.</p>
+          </details>
+          <details>
+            <summary>What if I haven’t decided on a budget?</summary>
+            <p>Choose “To be discussed” on the form. We can start with your priorities and separate essential changes from purchases that can wait.</p>
+          </details>
+          <details>
+            <summary>Can we discuss more than one room?</summary>
+            <p>Yes. Choose your main service and list the other rooms in the message. Mention any furniture, flooring or colours the rooms will share.</p>
+          </details>
+          <details>
+            <summary>What happens after the first conversation?</summary>
+            <p>We agree on the rooms to include and arrange a site visit. Measurements and photographs then help us prepare a layout, a scope of work and an estimate for you to review.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap footer-grid">
+        <div>
+          <a class="brand" href="index.html" aria-label="DreamSpace home">
+          <svg viewBox="0 0 54 54" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="miter">
+            <path d="M3 47h48M6 47V21L27 4l21 17v26M12 47V24l15-12 15 12v23M18 47V27l9-7 9 7v20M24 47V30l3-2.5 3 2.5V47"/>
+          </svg>
+          DreamSpace
+        </a>
+          <p>Designing Spaces, Creating Experiences.</p>
+          <p>A Kolkata interior design studio for homes, offices and hospitality spaces.</p>
+          <div class="socials">
+            <a href="https://www.facebook.com/" aria-label="Facebook"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M14 22v-9h3l.6-3.5H14V7.3c0-1 .4-1.8 1.9-1.8H18V2.3A23 23 0 0 0 15 2c-3.1 0-5 1.9-5 5v2.5H7V13h3v9z"/></svg></a>
+            <a href="https://www.instagram.com/" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.5" cy="6.5" r=".65" fill="currentColor"/></svg></a>
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M3 8h4v13H3zm2-6a2.3 2.3 0 1 0 0 4.6A2.3 2.3 0 1 0 5 2M10 8h4v1.8c.7-1.2 1.9-2.1 3.8-2.1 3.7 0 4.4 2.2 4.4 5.8V21H18v-6.8c0-1.8-.3-3-1.9-3S14 12.4 14 14.2V21h-4z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h2>Quick Links</h2>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="projects.html">Projects</a>
+          <a href="team.html">Our Team</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+        <div>
+          <h2>Our Services</h2>
+          <a href="services.html#residential">Residential</a>
+          <a href="services.html#commercial">Commercial</a>
+          <a href="services.html#kitchen">Modular Kitchen</a>
+          <a href="services.html#renovation">Renovation</a>
+        </div>
+        <div>
+          <h2>Contact Us</h2>
+          <address>
+            <p><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>Action Area I, New Town, Kolkata 700156</p>
+            <a href="tel:+913300000000"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2A20 20 0 0 1 2 5c0-1 1-2 2-2Z"/></svg>+91 33 0000 0000</a>
+            <a href="mailto:hello@dreamspace.example"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>hello@dreamspace.example</a>
+            <p><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></svg>Mon – Sat, 10 am – 6 pm</p>
+          </address>
+        </div>
+      </div>
+      <div class="wrap footer-base">
+        <small>© 2026 DreamSpace Interiors. All Rights Reserved.</small>
+        <small>Student portfolio · Fictional studio, projects, profiles and reviews. Photographs from <a href="https://unsplash.com/">Unsplash</a>.</small>
+      </div>
+    </footer>
+  </body>
+</html>
